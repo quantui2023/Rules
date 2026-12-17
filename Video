@@ -79,6 +79,7 @@ DOMAIN-SUFFIX,huluim.com
 DOMAIN-SUFFIX,hulustream.com
 DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,hulu.jp
+DOMAIN-SUFFIX,hulustream-com.akamaized.net
 
 # Apple TV
 DOMAIN,ocvideo.apple.com
@@ -108,3 +109,12 @@ USER-AGENT,AdultSwim-iOS*
 DOMAIN-SUFFIX,warnermediacdn.com
 DOMAIN-SUFFIX,ngtv.io
 DOMAIN-SUFFIX,adultswim.com
+
+#Fox One
+DOMAIN,fox-master-017.firebaseio.com
+DOMAIN-SUFFIX,digitalvideoplatform.com
+DOMAIN-SUFFIX,foxplus.com
+DOMAIN-SUFFIX,fox.com
+DOMAIN,prod1.fes.kts.fox
+DOMAIN,fox-client-player-intake.hydrolix.live
+DOMAIN,foxdtc-video.akamaized.net
